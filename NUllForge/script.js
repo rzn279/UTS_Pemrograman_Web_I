@@ -39,7 +39,7 @@ function masuk(user) {
 
 // Navbar 
 $('#nav').innerHTML = `
-  <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+  <div class="w-full px-6 lg:px-16 py-4 flex items-center justify-between">
     <a href="index.html" class="text-xl font-bold">Null<span class="text-emerald-400">Forge</span></a>
     <nav class="flex items-center gap-4 text-sm">
       ${sesi()
@@ -66,10 +66,9 @@ if (halaman === 'detail') {
   } else {
     $('#detail').innerHTML = `
       <a href="index.html" class="text-emerald-400 text-sm">← Kembali</a>
-      <div class="text-5xl my-4">${d.ikon}</div>
-      <h2 class="text-3xl font-bold mb-3">${d.judul}</h2>
-      <p class="text-slate-400 mb-6">${d.isi}</p>
-      <ul class="space-y-2 mb-8">${d.poin.map(p => `<li class="bg-slate-900 border border-slate-800 rounded-lg px-4 py-3">✔ ${p}</li>`).join('')}</ul>
+      <h2 class="text-3xl font-bold my-4">${d.judul}</h2>
+      <p class="text-slate-400 mb-6 max-w-3xl">${d.isi}</p>
+      <ul class="grid sm:grid-cols-2 gap-3 mb-8">${d.poin.map(p => `<li class="bg-slate-900 border border-slate-800 rounded-lg px-4 py-3">✔ ${p}</li>`).join('')}</ul>
       <a href="${sesi() ? 'menu.html' : 'register.html'}" class="${btn}">${sesi() ? 'Ke Menu Utama' : 'Daftar untuk Konsultasi'}</a>`;
   }
 }
@@ -105,7 +104,7 @@ if (halaman === 'login') {
   };
 }
 
-// ===== Validasi Registrasi =====
+// Validasi Registrasi 
 if (halaman === 'register') {
   $('#fReg').onsubmit = e => {
     e.preventDefault();
