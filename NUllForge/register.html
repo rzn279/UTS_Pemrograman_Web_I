@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<title>Registrasi – NullForge</title>
+</head> 
+<body data-page="register" class="bg-slate-950 text-slate-200 min-h-screen flex flex-col">
+<header id="nav" class="border-b border-slate-800"></header>
+
+<main class="flex-1 max-w-md w-full mx-auto px-4 py-14">
+  <form id="fReg" class="bg-slate-900 border border-slate-800 rounded-2xl p-7 space-y-4">
+    <h2 class="text-2xl font-bold">Registrasi</h2>
+    <div>
+      <label for="nama" class="text-sm text-slate-400">Nama Lengkap</label>
+      <input id="nama" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 focus:outline-none focus:border-emerald-400">
+    </div>
+    <div>
+      <label for="email" class="text-sm text-slate-400">Email</label>
+      <input id="email" type="email" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 focus:outline-none focus:border-emerald-400">
+    </div>
+    <div>
+      <label for="pass" class="text-sm text-slate-400">Password (min. 8 karakter)</label>
+      <input id="pass" type="password" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 focus:outline-none focus:border-emerald-400">
+    </div>
+    <div>
+      <label for="pass2" class="text-sm text-slate-400">Ulangi Password</label>
+      <input id="pass2" type="password" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 focus:outline-none focus:border-emerald-400">
+    </div>
+    <p id="pesan" class="text-red-400 text-sm min-h-5"></p>
+    <button class="w-full bg-emerald-400 text-slate-950 font-semibold py-2 rounded-lg hover:bg-emerald-300">Daftar</button>
+    <p class="text-sm text-slate-400">Sudah punya akun? <a href="login.html" class="text-emerald-400 underline">Masuk</a></p>
+  </form>
+</main>
+
+<footer class="border-t border-slate-800 py-6 text-center text-sm text-slate-400">@Copyright by 25552011213_Rizky_Nur_Rahman_TIF_RP_24B_CID</footer>
+<script src="script.js"></script>
+</body>
+</html>

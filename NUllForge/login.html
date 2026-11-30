@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<title>Login – NullForge</title>
+</head>
+<body data-page="login" class="bg-slate-950 text-slate-200 min-h-screen flex flex-col">
+<header id="nav" class="border-b border-slate-800"></header>
+ 
+<main class="flex-1 max-w-md w-full mx-auto px-4 py-14">
+  <form id="fLogin" class="bg-slate-900 border border-slate-800 rounded-2xl p-7 space-y-4">
+    <h2 class="text-2xl font-bold">Masuk</h2>
+    <div>
+      <label for="email" class="text-sm text-slate-400">Email</label>
+      <input id="email" type="email" placeholder="nama@email.com" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 focus:outline-none focus:border-emerald-400">
+    </div>
+    <div>
+      <label for="pass" class="text-sm text-slate-400">Password</label>
+      <input id="pass" type="password" placeholder="••••••" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 focus:outline-none focus:border-emerald-400">
+    </div>
+    <p id="pesan" class="text-red-400 text-sm min-h-5"></p>
+    <button class="w-full bg-emerald-400 text-slate-950 font-semibold py-2 rounded-lg hover:bg-emerald-300">Masuk</button>
+    <p class="text-sm text-slate-400">Belum punya akun? <a href="register.html" class="text-emerald-400 underline">Daftar</a></p>
+  </form>
+</main>
+
+<footer class="border-t border-slate-800 py-6 text-center text-sm text-slate-400">@Copyright by 25552011213_Rizky_Nur_Rahman_TIF_RP_24B_CID</footer>
+<script src="script.js"></script>
+</body>
+</html>
