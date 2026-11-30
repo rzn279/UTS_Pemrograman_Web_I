@@ -16,3 +16,16 @@ Nama : Rizky Nur Rahman
 **Halaman Menu Setelah Login**
 <img width="1356" height="557" alt="image" src="https://github.com/user-attachments/assets/8b66dddc-fa31-47a5-b522-587b1c648cfe" />
 <img width="1356" height="291" alt="image" src="https://github.com/user-attachments/assets/22d4b1fe-af7e-4808-9a88-001df96dfa1f" />
+**Test Koneksi**
+<img width="1366" height="701" alt="image" src="https://github.com/user-attachments/assets/f95e3a0e-60fc-486f-adcc-5030f1bb273c" />
+**Get Data**
+<img width="1366" height="701" alt="image" src="https://github.com/user-attachments/assets/194502b8-1bb5-46c7-9c33-f79ee01eaea1" />
+**Post Data**
+<img width="1366" height="701" alt="image" src="https://github.com/user-attachments/assets/a4b32718-4c0a-4dcb-b0ec-12b717322d51" />
+**Put Data**
+<img width="1366" height="701" alt="image" src="https://github.com/user-attachments/assets/15ad1ee0-aba9-4021-af3f-443fd7683abe" />
+**Delete Data**
+<img width="1366" height="701" alt="image" src="https://github.com/user-attachments/assets/fe97e210-4451-419c-a44f-cc9caaec2322" />
+**Hasil Akhir**
+<img width="1366" height="701" alt="image" src="https://github.com/user-attachments/assets/1a0c947f-b5e5-4fc3-a997-90e587d4bc03" />
+<img width="1366" height="701" alt="image" src="https://github.com/user-attachments/assets/b765d845-5c51-4dfe-bd12-0390dedd2c50" />
